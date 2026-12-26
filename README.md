@@ -1,6 +1,6 @@
 ## Hi, I'm Anthony! 👋
 
-I'm a CS Sophomore building my portfolio. Currently working on:
+I'm a CS Junior building my portfolio. Currently working on:
     
 * Personal Website (In Progress)
 
